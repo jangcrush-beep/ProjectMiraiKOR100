@@ -86,7 +86,7 @@
 'Hatsune Miku Project Mirai DX (하츠네 미쿠 Project Mirai 디럭스)'를 사랑하는 모든 분께 즐거운 플레이 경험이 되기를 바랍니다.
 
 
-## 크래딧
+## 패치 제작 크래딧
 
 #### 제작
 jangcrush (1Fe)
