@@ -84,3 +84,22 @@
 게임, 캐릭터, 음악 및 관련 콘텐츠의 권리는 각 권리자에게 있습니다.
 
 프로젝트 미라이를 사랑하는 모든 분께 즐거운 플레이 경험이 되기를 바랍니다.
+
+
+## 크래딧
+
+# 폰트
+
+카페24 아네모네, 카페24 슈퍼매직 Bold, 카페24 클래식타임, 카페24 아네모네, 카페24 써라운드, 에스코어 드림 시리즈, 상상토끼 정묵바위, 상상토끼 신비는 일곱살, 상상토끼 예림이도 일곱살, 상상토끼 꽃길, 둥근모꼴, 레시피코리아 Medium, 빛의계승자 Bold, 네이버 나눔손글씨고려글꼴, 이롭게 바탕체, Noto SANS KR, Noto Serif KR, 휴먼매직체, 휴먼엑스포, 휴먼태장백 등
+
+◎ 유 · 무료 폰트 구매 관련 (현재 소지 중입니다.)
+
+<img width="1879" height="922" alt="스크린샷 2025-10-21 012812" src="https://github.com/user-attachments/assets/5abed97e-42b7-4c78-bbc4-a1a47a4d120e" />
+
+<img width="777" height="938" alt="스크린샷 2025-10-21 012841" src="https://github.com/user-attachments/assets/1bba83a5-305b-4fb9-b6fd-90f2adcf4dbc" />
+
+<img width="797" height="938" alt="스크린샷 2025-10-21 012826" src="https://github.com/user-attachments/assets/5babd50e-a370-441a-a065-f92f47e0d6a0" />
+
+<img width="1035" height="742" alt="스크린샷 2025-10-21 012904" src="https://github.com/user-attachments/assets/95d9d88a-35e1-4941-8a5e-3aaf88a1b2a3" />
+
+<img width="1064" height="808" alt="스크린샷 2025-10-21 012858" src="https://github.com/user-attachments/assets/887629f8-8ce1-4464-b6d6-b72ced26d29b" />
