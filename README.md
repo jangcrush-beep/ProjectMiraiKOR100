@@ -91,7 +91,7 @@
 #### 제작
 jangcrush (1Fe)
 
-ChatGPT (6.2, Astra)
+ChatGPT (6.2, 6.3 Astra Midium)
 
 Google Gemini
 
